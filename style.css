@@ -1,0 +1,241 @@
+/* =========================================================
+   DongJu Park | Portfolio — shared stylesheet
+   Used by index.html (About Me) and work.html (My Work)
+   Palette: cream background + crimson (#990000) accents,
+   the same crimson used in my R graphs.
+   ========================================================= */
+
+:root {
+  --cream: rgb(250, 240, 210);
+  --card: #fffaf0;
+  --crimson: #990000;
+  --crimson-light: #f4dcd6;
+  --ink: #2b2118;
+  --muted: #6b5d4f;
+  --border: #e2d3b0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ---------- Header + navigation (same on every page) ---------- */
+.site-header {
+  background-color: var(--crimson);
+  color: white;
+  padding: 18px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.site-title {
+  font-size: 1.4rem;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  margin: 0;
+}
+
+.site-nav a {
+  color: white;
+  text-decoration: none;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-left: 18px;
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
+}
+
+.site-nav a:hover,
+.site-nav a.current {
+  border-bottom: 2px solid white;
+}
+
+/* ---------- Main layout ---------- */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px 20px 40px;
+}
+
+h1, h2, h3 {
+  color: var(--crimson);
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: 2.2rem;
+  margin-top: 10px;
+}
+
+a {
+  color: var(--crimson);
+}
+
+.lead {
+  font-size: 1.15rem;
+  color: var(--muted);
+}
+
+/* Card used for each section / project */
+.card {
+  background-color: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 20px 24px;
+  margin: 24px 0;
+  box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.caption {
+  color: var(--ink);
+  margin-top: 12px;
+}
+
+.open-link {
+  display: inline-block;
+  margin-top: 6px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+}
+
+/* ---------- About Me page pieces (from my original page) ---------- */
+.alert-box {
+  background-color: yellow;
+  color: red;
+  border: 2pt solid red;
+  padding: 15px;
+  width: fit-content;
+  margin: 20px auto 0;
+}
+
+.photo-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.photo-row img {
+  width: 300px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+details summary {
+  cursor: pointer;
+  font-weight: bold;
+  color: var(--crimson);
+}
+
+fieldset {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background-color: var(--card);
+}
+
+.box {
+  height: 50px;
+  margin: 10px;
+  border: 1px solid black;
+  border-radius: 10px;
+  box-shadow: 5px 5px 10px 2px rgba(0, 0, 0, 0.3);
+}
+
+.col1 { background-color: green; }
+.col2 { background-color: #f79d65; }
+.col3 { background-color: #f4845f; }
+.col4 { background-color: #f27059; }
+
+.intro {
+  margin: 20px; /* same margin as .box-model so they line up */
+}
+
+.box-model {
+  background-color: lightgrey;
+  width: 50%;
+  border: 15px dashed red;
+  padding: 50px;
+  margin: 20px;
+}
+
+/* Big call-to-action link to My Work */
+.button-link {
+  display: inline-block;
+  background-color: var(--crimson);
+  color: white;
+  text-decoration: none;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  padding: 12px 22px;
+  border-radius: 8px;
+}
+
+.button-link:hover {
+  background-color: #7a0000;
+}
+
+/* ---------- My Work page: embeds + images ---------- */
+.embed {
+  width: 100%;
+  border: 2px solid var(--crimson);
+  border-radius: 8px;
+  background-color: white;
+  display: block;
+}
+
+.embed-p5 {
+  max-width: 440px;
+  height: 440px;
+}
+
+.embed-strudel {
+  height: 480px;
+}
+
+.chart {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background-color: white;
+}
+
+.chart-description {
+  font-style: italic;
+  color: var(--muted);
+}
+
+.reflection {
+  border-left: 6px solid var(--crimson);
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+  padding: 20px;
+  border-top: 1px solid var(--border);
+}
+
+/* Small screens */
+@media (max-width: 600px) {
+  .box-model {
+    width: auto;
+    padding: 20px;
+  }
+  .site-nav a {
+    margin-left: 0;
+    margin-right: 14px;
+  }
+}

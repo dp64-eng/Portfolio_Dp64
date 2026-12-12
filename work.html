@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DongJu Park | Portfolio – My Work</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <p class="site-title">DongJu Park | Portfolio</p>
+    <nav class="site-nav">
+      <a href="index.html">About Me</a>
+      <a href="work.html" class="current">My Work</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>My Work</h1>
+    <p class="lead">Three projects from this semester: generative art in p5.js, a song in Strudel, and data visualizations in R.</p>
+
+    <!-- ================= GENERATIVE ART ================= -->
+    <section class="card" id="generative-art">
+      <h2>Generative Art: Random Triangle Tiles</h2>
+
+      <iframe class="embed embed-p5"
+              src="https://editor.p5js.org/dp64/full/vUeYMDqkx"
+              title="Generative art sketch by DongJu Park, made in p5.js"></iframe>
+
+      <a class="open-link" href="https://editor.p5js.org/dp64/sketches/vUeYMDqkx" target="_blank">
+        Open the sketch in the p5.js editor ↗
+      </a>
+
+      <p class="caption">
+        This p5.js sketch fills the canvas with a 6×6 grid of tiles. Each tile gets a random color from a five-color
+        palette, with a triangle on top in a second color from the same palette. I used the remainder operator
+        (<code>%</code>) to wrap back to the start of the color array, so the triangle always contrasts with its tile.
+        Every time the page loads, you get a new pattern.
+      </p>
+    </section>
+
+    <!-- ================= STRUDEL SONG ================= -->
+    <section class="card" id="strudel-song">
+      <h2>Strudel Song: Minecraft Motivation Song</h2>
+
+      <iframe class="embed embed-strudel"
+              src="https://strudel.cc/#Ly8gUHJlYmFrZSBzY3JpcHQKLy8KLy8gVGhpcyBpcyBjb2RlIHRoYXQgaXMgbG9hZGVkIGJlZm9yZSB5b3VyIHBhdHRlcm4gaXMgcnVuLgovLyBZb3UgY2FuIHVzZSBpdCB0byBkZWZpbmUgY3VzdG9tIGZ1bmN0aW9ucyB0byB1c2UgaW4gYW55IHBhdHRlcm4uCi8vIAovLyBUaGlzIGlzIGFuIGluaXRpYWwgZXhhbXBsZSBzY3JpcHQuIFlvdSBjYW4gZWRpdCBpdCB0byBhZGQgCi8vIHlvdXIgb3duIGZ1bnRpb25zLgovLwovLyBUbyB1c2UgYSBzY3JpcHQgc2hhcmVkIGJ5IHNvbWUgb3RoZXIgdXNlciB5b3UgY2FuIHVzZQovLyB0aGUgaW1wb3J0LWJ1dHRvbiBvciBwYXN0ZSB0aGUgc2NyaXB0IGluIHRoaXMgZWRpdG9yLgoKY29uc3QgcmF0Y2hldCA9IHJlZ2lzdGVyKCdyYXRjaGV0JywgKHBhdCkgPT4gcGF0LnNvbWV0aW1lcyhwbHkoMikpKQoKLy8gTWluZWNyYWZ0IG1vdGl2YXRpb24gc29uZwovLyBNYWRlIGJ5IERvbmdqdSBQYXJrCiAKc2V0Y3BzKDcyLzYwLzQpIC8vIDcyIEJQTQogCi8vIFBJQU5PIE1FTE9EWQptZWxvZHk6IG5vdGUoIjxbZnM0IGE0IH4gZDVdIFtkNSB%2BIGI0IGE0XSBbYjQgfiBhNCBmczRdIFtlNCB%2BIGNzNCB%2BXSBbZnM0IGE0IH4gYjRdIFthNCB%2BIGZzNCBlNF0gW2Q0IGU0IGZzNCBhNF0gW2Q0IH4gfiB%2BXT4iKQogIC5zb3VuZCgicGlhbm8iKQogIC5nYWluKDAuOCkKICAucm9vbSgwLjQpCiAKLy8gU1lOVEggSE9PSwpob29rOiBub3RlKCI8W2E1IH4gZnM1IGE1IH4gZDYgYTUgfl0gW2ZzNSB%2BIGQ1IGZzNSB%2BIGI1IGZzNSB%2BXSBbZzUgfiBkNSBnNSB%2BIGI1IGc1IH5dIFtlNSB%2BIGNzNSBlNSB%2BIGE1IGU1IH5dPiIpCiAgLnNvdW5kKCJzYXd0b290aCIpCiAgLmxwZigxNDAwKQogIC5kZWxheSgwLjI1KQogIC5nYWluKDAuMykKIAovLyBQSUFOTyBDSE9SRFMKY2hvcmRzOiBub3RlKCI8W2QzLGZzMyxhM10gW2IyLGQzLGZzM10gW2cyLGIyLGQzXSBbYTIsY3MzLGUzXT4iKQogIC5zdHJ1Y3QoInggfiB%2BIHggfiB%2BIHggfiIpCiAgLnNvdW5kKCJwaWFubyIpCiAgLmdhaW4oMC40NSkKICAucm9vbSgwLjMpCiAKLy8gQkFTUwpiYXNzOiBub3RlKCI8ZDIgYjEgZzEgYTE%2BIikKICAuc291bmQoInRyaWFuZ2xlIikKICAubHBmKDUwMCkKICAuZ2FpbigwLjYpCiAKLy8gRFJVTVMKa2ljazogcygiPFtiZCB%2BIGJkIH5dIFtiZCB%2BIGJkIGJkXT4iKS5iYW5rKCJSb2xhbmRUUjgwOCIpLmdhaW4oMC43KQpzbmFyZTogcygifiBzZCB%2BIHNkIikuYmFuaygiUm9sYW5kVFI4MDgiKS5nYWluKDAuNikKaGF0czogcygiaGgqOCIpLmJhbmsoIlJvbGFuZFRSODA4IikuZ2FpbigwLjMp"
+              title="Minecraft Motivation Song by DongJu Park, made in Strudel"></iframe>
+
+      <a class="open-link" target="_blank"
+         href="https://strudel.cc/#Ly8gUHJlYmFrZSBzY3JpcHQKLy8KLy8gVGhpcyBpcyBjb2RlIHRoYXQgaXMgbG9hZGVkIGJlZm9yZSB5b3VyIHBhdHRlcm4gaXMgcnVuLgovLyBZb3UgY2FuIHVzZSBpdCB0byBkZWZpbmUgY3VzdG9tIGZ1bmN0aW9ucyB0byB1c2UgaW4gYW55IHBhdHRlcm4uCi8vIAovLyBUaGlzIGlzIGFuIGluaXRpYWwgZXhhbXBsZSBzY3JpcHQuIFlvdSBjYW4gZWRpdCBpdCB0byBhZGQgCi8vIHlvdXIgb3duIGZ1bnRpb25zLgovLwovLyBUbyB1c2UgYSBzY3JpcHQgc2hhcmVkIGJ5IHNvbWUgb3RoZXIgdXNlciB5b3UgY2FuIHVzZQovLyB0aGUgaW1wb3J0LWJ1dHRvbiBvciBwYXN0ZSB0aGUgc2NyaXB0IGluIHRoaXMgZWRpdG9yLgoKY29uc3QgcmF0Y2hldCA9IHJlZ2lzdGVyKCdyYXRjaGV0JywgKHBhdCkgPT4gcGF0LnNvbWV0aW1lcyhwbHkoMikpKQoKLy8gTWluZWNyYWZ0IG1vdGl2YXRpb24gc29uZwovLyBNYWRlIGJ5IERvbmdqdSBQYXJrCiAKc2V0Y3BzKDcyLzYwLzQpIC8vIDcyIEJQTQogCi8vIFBJQU5PIE1FTE9EWQptZWxvZHk6IG5vdGUoIjxbZnM0IGE0IH4gZDVdIFtkNSB%2BIGI0IGE0XSBbYjQgfiBhNCBmczRdIFtlNCB%2BIGNzNCB%2BXSBbZnM0IGE0IH4gYjRdIFthNCB%2BIGZzNCBlNF0gW2Q0IGU0IGZzNCBhNF0gW2Q0IH4gfiB%2BXT4iKQogIC5zb3VuZCgicGlhbm8iKQogIC5nYWluKDAuOCkKICAucm9vbSgwLjQpCiAKLy8gU1lOVEggSE9PSwpob29rOiBub3RlKCI8W2E1IH4gZnM1IGE1IH4gZDYgYTUgfl0gW2ZzNSB%2BIGQ1IGZzNSB%2BIGI1IGZzNSB%2BXSBbZzUgfiBkNSBnNSB%2BIGI1IGc1IH5dIFtlNSB%2BIGNzNSBlNSB%2BIGE1IGU1IH5dPiIpCiAgLnNvdW5kKCJzYXd0b290aCIpCiAgLmxwZigxNDAwKQogIC5kZWxheSgwLjI1KQogIC5nYWluKDAuMykKIAovLyBQSUFOTyBDSE9SRFMKY2hvcmRzOiBub3RlKCI8W2QzLGZzMyxhM10gW2IyLGQzLGZzM10gW2cyLGIyLGQzXSBbYTIsY3MzLGUzXT4iKQogIC5zdHJ1Y3QoInggfiB%2BIHggfiB%2BIHggfiIpCiAgLnNvdW5kKCJwaWFubyIpCiAgLmdhaW4oMC40NSkKICAucm9vbSgwLjMpCiAKLy8gQkFTUwpiYXNzOiBub3RlKCI8ZDIgYjEgZzEgYTE%2BIikKICAuc291bmQoInRyaWFuZ2xlIikKICAubHBmKDUwMCkKICAuZ2FpbigwLjYpCiAKLy8gRFJVTVMKa2ljazogcygiPFtiZCB%2BIGJkIH5dIFtiZCB%2BIGJkIGJkXT4iKS5iYW5rKCJSb2xhbmRUUjgwOCIpLmdhaW4oMC43KQpzbmFyZTogcygifiBzZCB%2BIHNkIikuYmFuaygiUm9sYW5kVFI4MDgiKS5nYWluKDAuNikKaGF0czogcygiaGgqOCIpLmJhbmsoIlJvbGFuZFRSODA4IikuZ2FpbigwLjMp">
+        Open the song in Strudel ↗
+      </a>
+
+      <p class="caption">
+        This upbeat 72 BPM track layers a piano melody, a filtered sawtooth synth hook, piano chords, a triangle-wave
+        bass, and Roland TR-808 drums, all cycling through the same D–Bm–G–A chord progression. Press play in the
+        player above to hear it. The most interesting part for me was naming each layer (<code>melody:</code>,
+        <code>hook:</code>, <code>bass:</code>) so they all play at once, which made it feel like arranging parts in a band.
+      </p>
+    </section>
+
+    <!-- ================= R DATA VISUALIZATIONS ================= -->
+    <section class="card" id="r-visualizations">
+      <h2>R Data Visualizations: <em>Modern Family</em> Episode Data</h2>
+      <p>
+        For the “R You Watching?” project, I analyzed 250 aired episodes of <em>Modern Family</em> using episode
+        data from TVmaze (CC BY-SA 4.0).
+      </p>
+
+      <h3>1. Episode Ratings</h3>
+      <img class="chart" src="images/episode-ratings.png"
+           alt="Crimson histogram of Modern Family episode ratings. The x-axis shows episode rating from about 5.4 to 8.6 and the y-axis shows number of episodes. Most episodes fall between 5.8 and 7.6. The tallest bar is between 7.4 and 7.6 with 34 episodes, and only a few episodes are below 5.8 or above 8.0, with a single episode near 8.5.">
+      <p class="chart-description">
+        A histogram showing how many episodes received each rating.
+      </p>
+      <p class="caption">
+        Most episodes are rated between about 5.8 and 7.6, and the busiest range is 7.4–7.6 with 34 episodes.
+        The shape is spread out fairly evenly with no long tail, so I expected the mean and median to be close.
+        I customized the graph with crimson bars, clearer axis labels, and the <code>breaks</code> argument to
+        control the number of bins.
+      </p>
+
+      <h3>2. Ratings Over Time</h3>
+      <img class="chart" src="images/ratings-over-time.png"
+           alt="Crimson line graph titled Ratings Stay Steady Across the Series. The x-axis is episode order from 1 to 250 and the y-axis is episode rating from 0 to 10. Ratings start around 7.5 to 8 in the early episodes, gradually fall to a low of about 5.5 to 6.5 between roughly episodes 130 and 190, then climb back to around 7 by the final episodes.">
+      <p class="chart-description">
+        A line graph of every episode's rating in the order the episodes aired.
+      </p>
+      <p class="caption">
+        On a 0–10 scale the ratings look steady, but zooming in shows a clear pattern: early seasons sit around
+        7.5–8, the middle of the series dips to about 5.5–6.5, and the final episodes recover to around 7.
+        I found this interesting because I personally enjoyed the middle episodes the most, when many characters
+        go through their biggest development.
+      </p>
+
+      <h3>3. Episode Storylines</h3>
+      <img class="chart" src="images/summary-words.png"
+           alt="Bar chart titled Phil Shows Up the Most in Episode Descriptions. It counts how often four character names appear in episode descriptions: Phil about 199, Claire about 182, Gloria about 175, and Mitchell about 95. Bars alternate between dark red and bright red.">
+      <p class="chart-description">
+        A bar chart counting how often four main characters' names appear in episode descriptions.
+      </p>
+      <p class="caption">
+        Phil is mentioned the most (about 199 times), followed closely by Claire and Gloria, while Mitchell
+        appears about half as often. This fits my impression that Phil is involved with almost every other
+        character. I learned how to turn text data into word counts and compare them with a bar graph.
+      </p>
+    </section>
+
+    <!-- ================= REFLECTION ================= -->
+    <section class="card reflection" id="reflection">
+      <h2>Reflection</h2>
+      <p>
+        Looking back, the biggest connection between my projects is that each one uses code to turn a simple
+        set of rules into something you can see or hear. In p5.js, a loop and a random number produced a
+        different piece of art each time; in Strudel, short text patterns became a full song with layered
+        instruments; and in R, a few functions turned 250 episodes of data into graphs that told a story I
+        hadn't noticed just from watching the show. The skill I developed most this semester is breaking a
+        bigger goal into small, testable steps, which is something I want to keep using as I explore data
+        analysis for finance and business.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    DongJu Park | Portfolio · INFO-I101
+  </footer>
+</body>
+</html>
